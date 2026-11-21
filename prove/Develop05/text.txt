@@ -1,0 +1,4 @@
+1850
+SimpleGoal|Run a marathon|run faster and longer|1000|True
+EternalGoal|Read Scriptures|Read a chapter a day|100|False|2
+ChecklistGoal|Temple|Go to the temple|50|True|3|3|500
