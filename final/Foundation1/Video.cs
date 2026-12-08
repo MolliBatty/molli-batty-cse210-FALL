@@ -10,8 +10,32 @@ class Video{
         _title = title;
         _author = author;
         _length = length;
-        _comments = new LinkedList<Comment>();
+        _comments = new List<Comment>();
     }
+
+    public void DisplayVideo()
+    {
+       Console.WriteLine($"{_title}, {_author}, {_length}");
+       Console.WriteLine($"Comments: {_comments}");
+       foreach (Comment c in _comments)
+        {
+            c.Display();
+        } 
+        Console.WriteLine();
+    }
+
+    public void AddComment(string username, string comment)
+    {
+        Comment newComeent = new Comment(username, comment);
+        _comments.Add(newComeent);
+
+    }
+
+    public int NumberofComments()
+    {
+        return _comments.Count();
+    }
+
 
     
 }
