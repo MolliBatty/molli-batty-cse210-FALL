@@ -19,5 +19,11 @@ class Program
         video3.AddComment("BrotherGoddridge1","That dang Elf on the Shelf, what the blazes.");
         video3.AddComment("Brother_Goddridge2", "I was the best at hiding the Elf on the Shelf the kids gave up and forgot about it!");
         video3.AddComment("Br0ther-G0ddr1dge3", "Always loved it when my kids found the Elf on the Shelf.");
+
+        List<Video> videos = new List<Video>();
+
+        videos.Add(video1);
+        videos.Add(video2);
+        videos.Add(video3);
     }
 }
