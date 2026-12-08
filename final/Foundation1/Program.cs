@@ -25,5 +25,10 @@ class Program
         videos.Add(video1);
         videos.Add(video2);
         videos.Add(video3);
+
+        foreach (Video v in videos)
+        {
+            v.DisplayVideo();
+        }
     }
 }

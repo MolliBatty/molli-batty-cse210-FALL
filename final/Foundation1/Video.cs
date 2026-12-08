@@ -16,7 +16,7 @@ class Video{
     public void DisplayVideo()
     {
        Console.WriteLine($"{_title}, {_author}, {_length}");
-       Console.WriteLine($"Comments: {_comments}");
+       Console.WriteLine($"Comments: {NumberofComments()}");
        foreach (Comment c in _comments)
         {
             c.Display();
