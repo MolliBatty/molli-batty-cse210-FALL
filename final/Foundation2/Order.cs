@@ -41,7 +41,7 @@ class Order
         string label = "";
         foreach (Product p in _products)
         {
-            label += $"{p.GetProductName()} - {p.GetId()}";
+            label += $"{p.GetProductName()} - {p.GetId()}\n";
         }
         return label;
     }
