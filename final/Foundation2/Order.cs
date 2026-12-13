@@ -39,6 +39,15 @@ class Order
     public string GetPackingLabel()
     {
         string label = "";
-        foreach
+        foreach (Product p in _products)
+        {
+            label += $"{p.GetProductName()} - {p.GetId()}";
+        }
+        return label;
+    }
+
+    public string GetShipplingLabel()
+    {
+        return $"{_customer.GetName()}\n{_customer.GetAddress().GetFullAddress()}";
     }
 }
